@@ -4,6 +4,8 @@ Scenario 1. Create a new account
 Scenario 2. Login, find the most expensive dress and add it to the cart, log out
 Scenario 3. Back in again, ensuring the dress is still in the cart
 
+Used approach: Cucumber(BDD) + Selenium + Java + Maven
+
 # How to run:
 1) In _/src/test/java/steps/hooks/Hooks.java_ point your driver(s) location
 
