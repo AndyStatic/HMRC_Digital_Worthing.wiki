@@ -13,7 +13,7 @@ In InelliJ IDEA it also can be run via _/src/test/java/runner/TestRunner.java_
 
 # What can be improved:
 1) Randomized email or taken from data source for creating new user. Currently needs to be changed manually in all scenarios
-2) DataTable for data used in Scenario 1, and populated by 1 step in once. Pros - this will minimize amount of steps. Cons - one step - one action is more correct approach from management point of view.
+2) Use DataTable for data population in Scenario 1, so populate it all in 1 step. Pros - this will minimize amount of steps. Cons - one step - one action sometimes is more preferred approach from test management point of view.
 
 # Issues:
 1) "Find the most expensive dress and add it to the cart"
