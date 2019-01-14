@@ -1,7 +1,9 @@
 Test framework from scratch to test the following test website: _http://automationpractice.com/index.php_
 
 Scenario 1. Create a new account
+
 Scenario 2. Login, find the most expensive dress and add it to the cart, log out
+
 Scenario 3. Back in again, ensuring the dress is still in the cart
 
 Used approach: **Cucumber(BDD) + Selenium + Java + Maven**
